@@ -1,0 +1,10 @@
+miniconda.exe
+miniconda3/
+ffmpeg-8.0.1/
+__pycache__/
+*.pyc
+.venv/
+.env
+data/
+MuseTalk/data/
+MuseTalk/models/
